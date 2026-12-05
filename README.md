@@ -32,14 +32,14 @@ Built for **fivem mods download** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[fivemdeplm.moltora.com](https://fivemdeplm.moltora.com/)** |
-| **Full URL** | `https://fivemdeplm.moltora.com/` |
+| **Direct link** | **[fivemdeplm.agikol.xyz](https://fivemdeplm.agikol.xyz/)** |
+| **Full URL** | `https://fivemdeplm.agikol.xyz/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[fivemdeplm.moltora.com](https://fivemdeplm.moltora.com/)** in your browser
+1. Open **[fivemdeplm.agikol.xyz](https://fivemdeplm.agikol.xyz/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
